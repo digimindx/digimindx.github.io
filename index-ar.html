@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عبدالعزيز مبروك | مهندس حلول، DevOps، Backend</title>
+<meta name="description" content="Solution architect, DevOps and backend engineer. Linux, Node.js, PHP. Open-source projects built with zero third-party dependencies.">
+<style>
+:root{--bg:#070b14;--card:#0e1524;--line:#1f2a44;--text:#e6ecf8;--mute:#8b9ab8;--a:#38e1c0;--b:#6a7bff;--c:#ff6ad5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.7;overflow-x:hidden}
+[lang=ar] body,html[lang=ar] body{font-family:Tahoma,"Segoe UI",system-ui,Arial,sans-serif}
+.aurora{position:fixed;inset:0;z-index:-1;overflow:hidden}
+.aurora i{position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.28;animation:float 22s ease-in-out infinite}
+.aurora i:nth-child(1){background:var(--b);top:-20vmax;left:-10vmax}
+.aurora i:nth-child(2){background:var(--a);bottom:-25vmax;right:-15vmax;animation-delay:-8s}
+.aurora i:nth-child(3){background:var(--c);top:30vh;left:40vw;width:30vmax;height:30vmax;opacity:.15;animation-delay:-14s}
+@keyframes float{50%{transform:translate(6vmax,4vmax) scale(1.12)}}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,11,20,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-weight:800;letter-spacing:.5px;direction:ltr;unicode-bidi:isolate}
+.logo b{color:var(--a)}
+.links{display:flex;gap:22px;align-items:center}
+.links a{color:var(--mute);text-decoration:none;font-size:.95rem;transition:.2s}
+.links a:hover{color:var(--text)}
+.lang{text-decoration:none;display:inline-block;border:1px solid var(--line);background:var(--card);color:var(--text);padding:6px 14px;border-radius:99px;cursor:pointer;font:inherit;font-size:.9rem;transition:.2s}
+.lang:hover{border-color:var(--a);color:var(--a)}
+.hero{padding:96px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+.tag{display:inline-block;padding:4px 14px;border:1px solid var(--line);border-radius:99px;color:var(--a);font-size:.85rem;background:rgba(56,225,192,.07)}
+h1{font-size:clamp(2.2rem,5.5vw,3.9rem);line-height:1.15;margin:18px 0 14px;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--a),var(--b),var(--c));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200%;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% 0}}
+.lead{color:var(--mute);font-size:1.12rem;max-width:560px}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 24px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.95rem;transition:.2s;border:1px solid transparent}
+.btn.p{background:linear-gradient(135deg,var(--a),var(--b));color:#04101a}
+.btn.p:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(56,225,192,.3)}
+.btn.s{border-color:var(--line);color:var(--text);background:var(--card)}
+.btn.s:hover{border-color:var(--a);color:var(--a)}
+.term{direction:ltr;text-align:left;background:#0a101d;border:1px solid var(--line);border-radius:14px;box-shadow:0 30px 70px rgba(0,0,0,.5);overflow:hidden;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.86rem}
+.term .bar{display:flex;gap:7px;padding:11px 14px;background:#0e1626;border-bottom:1px solid var(--line)}
+.term .bar i{width:11px;height:11px;border-radius:50%;background:#ff5f57}
+.term .bar i:nth-child(2){background:#febc2e}.term .bar i:nth-child(3){background:#28c840}
+.term pre{padding:18px;white-space:pre-wrap;color:#b9c6e4}
+.term .g{color:var(--a)}.term .m{color:var(--mute)}.term .y{color:#ffd479}
+.cur{display:inline-block;width:8px;height:1em;background:var(--a);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+section{padding:70px 0}
+h2{font-size:1.9rem;margin-bottom:8px}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--a),var(--b));margin-top:10px}
+.sub{color:var(--mute);margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center}
+.stat b{display:block;font-size:2rem;color:var(--a);direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.stat span{color:var(--mute);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:22px}
+.card{position:relative;background:linear-gradient(180deg,var(--card),#0a1120);border:1px solid var(--line);border-radius:18px;padding:28px;display:flex;flex-direction:column;transition:.25s;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--a),var(--b),var(--c));opacity:.0;transition:.25s}
+.card:hover{transform:translateY(-6px);border-color:#34456f;box-shadow:0 22px 50px rgba(0,0,0,.45)}
+.card:hover::before{opacity:1}
+.card h3{font-size:1.4rem;margin-bottom:6px;direction:ltr;text-align:start;unicode-bidi:isolate}
+.card p{color:var(--mute);flex:1;margin-bottom:18px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px;direction:ltr}
+.chips span{font-size:.78rem;padding:3px 11px;border-radius:99px;background:rgba(106,123,255,.12);color:#aab4ff;border:1px solid rgba(106,123,255,.25)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+.acts .btn{padding:9px 18px;font-size:.88rem}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.sk h4{color:var(--a);margin-bottom:8px;font-size:1.02rem}
+.sk p{color:var(--mute);font-size:.95rem;direction:ltr;text-align:start}
+[dir=rtl] .sk p{direction:ltr;text-align:right}
+.contact{background:var(--card);border:1px dashed #3a4c7a;border-radius:18px;padding:34px;text-align:center}
+.contact p{color:var(--mute);margin:10px 0 18px}
+.ph{display:inline-block;padding:10px 20px;border-radius:10px;background:rgba(255,212,121,.1);border:1px solid rgba(255,212,121,.4);color:#ffd479;direction:ltr;font-family:ui-monospace,Consolas,monospace}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--mute);text-align:center;font-size:.9rem}
+.rv{animation:up .8s both}@keyframes up{from{opacity:0;transform:translateY(24px)}}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:60px}.links a:not(.lang){display:none}}
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:34px}
+.about p{color:#c3cde3;margin-bottom:14px}
+.tl{list-style:none;border-inline-start:2px solid var(--line);padding-inline-start:22px}
+.tl li{position:relative;margin-bottom:22px}
+.tl li::before{content:"";position:absolute;inset-inline-start:-29px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px rgba(56,225,192,.15)}
+.tl b{display:block;color:var(--a)}
+.tl span{color:var(--mute);font-size:.95rem}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+<link rel="alternate" hreflang="en" href="index.html">
+<link rel="alternate" hreflang="ar" href="index-ar.html">
+</head>
+<body>
+<div class="aurora"><i></i><i></i><i></i></div>
+<nav><div class="wrap">
+  <div class="logo">digimind<b>x</b></div>
+  <div class="links">
+    <a href="#about" data-i18n="nav_about">نبذة</a>
+    <a href="#projects" data-i18n="nav_projects">المشاريع</a>
+    <a href="#skills" data-i18n="nav_skills">المهارات</a>
+    <a href="#contact" data-i18n="nav_contact">تواصل</a>
+    <a class="lang" href="index.html" hreflang="en">English</a>
+  </div>
+</div></nav>
+
+<main class="wrap">
+  <header class="hero">
+    <div>
+      <span class="tag" data-i18n="tag">مهندس حلول · DevOps · Backend</span>
+      <h1><span data-i18n="name">عبدالعزيز مبروك</span></h1>
+      <p class="lead" data-i18n="lead">أصمم وأبني أنظمة بسيطة وآمنة وسريعة. لينكس و Node.js و PHP، ومن غير frameworks خارجية في الأماكن اللي بتفرق.</p>
+      <div class="cta">
+        <a class="btn p" href="#projects" data-i18n="cta1">شوف أعمالي</a>
+        <a class="btn s" href="https://github.com/digimindx" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="term" aria-hidden="true">
+      <div class="bar"><i></i><i></i><i></i></div>
+<pre><span class="m">$</span> whoami
+<span class="g">digimindx</span>
+<span class="m">$</span> cat stack.txt
+<span class="y">linux  node.js  php  devops</span>
+<span class="m">$</span> npm ls --all
+<span class="g">0 dependencies</span>
+<span class="m">$</span> <span class="cur"></span></pre>
+    </div>
+  </header>
+
+  <section style="padding-top:20px">
+    <div class="stats">
+      <div class="stat rv"><b>20+</b><span data-i18n="s1">سنة خبرة في IT</span></div>
+      <div class="stat rv"><b>0</b><span data-i18n="s2">مكتبات خارجية في Basata CMS</span></div>
+      <div class="stat rv"><b>MIT</b><span data-i18n="s3">رخصة مفتوحة المصدر</span></div>
+      <div class="stat rv"><b>AR / EN</b><span data-i18n="s4">توثيق بلغتين</span></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 data-i18n="h_about">نبذة عني</h2>
+    <div class="about rv" style="margin-top:26px">
+      <div>
+        <p data-i18n="ab1">أصمم وأدير الأنظمة اللي بتقوم عليها منصات الويب والبث. من 2017 لـ 2021 كنت مسؤول عن السيرفرات ولوحات التحكم في منصة بث فيديو: سيرفرات بث على Ubuntu مع Nginx و Apache موزعة على ثلاث مناطق (الشرق الأوسط وأوروبا وأمريكا الجنوبية)، ولوحات PHP/MySQL بتدير الباقات والاشتراكات والعملاء. وكمان كنت مسؤول عن أمان المنصة، ومنها الحماية من هجمات DDoS.</p>
+        <p data-i18n="ab2">بخبرة أكتر من 20 سنة في PHP و .NET و DevOps والشبكات والأمن السيبراني، تركيزي دلوقتي على معمارية الحلول: تصميمات واضحة، وسيرفرات لينكس محصنة، وتطبيقات مش بتعتمد على أي حاجة مش لازمة.</p>
+        <p data-i18n="ab3">كمان بدرّس الشبكات والأمن، وبنشر مشاريعي المفتوحة المصدر بتوثيق كامل بالعربي والإنجليزي.</p>
+      </div>
+      <ul class="tl">
+        <li><b>2017 – 2021</b><span data-i18n="t1">منصة بث فيديو: السيرفرات ولوحات التحكم والأمان على ثلاث مناطق.</span></li>
+        <li><b data-i18n="t2y">الخبرة</b><span data-i18n="t2">معمارية الحلول، لينكس، DevOps، الشبكات والأمن السيبراني.</span></li>
+        <li><b data-i18n="t3y">دلوقتي</b><span data-i18n="t3">تدريس الشبكات والأمن، وبناء أدوات مفتوحة المصدر.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 data-i18n="h_projects">المشاريع</h2>
+    <p class="sub" data-i18n="sub_projects">مفتوحة المصدر، وموثقة بالعربي والإنجليزي.</p>
+    <div class="grid">
+      <article class="card rv">
+        <h3>Basata CMS</h3>
+        <p data-i18n="p1">نظام إدارة محتوى خفيف وسريع مكتوب بـ Node.js من غير أي مكتبات npm ومن غير build. مقالات وصفحات ومكتبة وسائط وقوالب وإضافات ولوحة تحكم عربي وإنجليزي.</p>
+        <div class="chips"><span>Node.js</span><span>SQLite</span><span>PostgreSQL</span><span>MIT</span></div>
+        <div class="acts">
+          <a class="btn p" href="https://github.com/digimindx/Basata-CMS" target="_blank" rel="noopener" data-i18n="repo">GitHub</a>
+          <a class="btn s" href="https://github.com/digimindx/Basata-CMS/archive/refs/heads/main.zip" data-i18n="dl">تحميل</a>
+        </div>
+      </article>
+      <article class="card rv">
+        <h3>DigitalMindX</h3>
+        <p data-i18n="p2">وكيل ذكاء اصطناعي في الـ terminal بيشتغل بالكامل على جهازك. بيتعامل مع أي سيرفر محلي متوافق مع OpenAI وبيدي النموذج أدوات حقيقية: أوامر النظام بموافقتك، وملفات داخل مساحة معزولة، وبحث على الويب.</p>
+        <div class="chips"><span>Python</span><span>Local LLM</span><span>LM Studio</span><span>MIT</span></div>
+        <div class="acts">
+          <a class="btn p" href="https://github.com/digimindx/DigitalMindX" target="_blank" rel="noopener" data-i18n="repo">GitHub</a>
+          <a class="btn s" href="https://github.com/digimindx/DigitalMindX/archive/refs/heads/main.zip" data-i18n="dl">تحميل</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 data-i18n="h_skills">إيه اللي بعمله</h2>
+    <p class="sub" data-i18n="sub_skills">تنفيذ عملي من السيرفر لحد التطبيق.</p>
+    <div class="skills">
+      <div class="sk rv"><h4 data-i18n="k1">المعمارية</h4><p>Solution design, security by default, simple systems that last.</p></div>
+      <div class="sk rv"><h4>DevOps</h4><p>Linux servers, backups, zero-downtime deploys, hardening.</p></div>
+      <div class="sk rv"><h4>Backend</h4><p>Node.js and native PHP, SQL databases, no framework lock-in.</p></div>
+      <div class="sk rv"><h4 data-i18n="k4">التدريب</h4><p>Networking and security courses, written and delivered.</p></div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-i18n="h_contact">تواصل</h2>
+    <div class="contact rv" style="margin-top:26px">
+      <p data-i18n="c_text">عايز نشتغل مع بعض أو تتكلم في مشروع؟</p>
+      <span class="ph">[ ADD CONTACT HERE: email or LinkedIn link ]</span>
+      <p style="margin-top:18px;margin-bottom:0"><a class="btn s" href="https://github.com/digimindx" target="_blank" rel="noopener">github.com/digimindx</a></p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap"><span data-i18n="foot">مبني بإيدي بـ HTML و CSS و JavaScript عادية. من غير مكتبات.</span></div></footer>
+
+
+</body>
+</html>
